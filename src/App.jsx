@@ -1,10 +1,11 @@
 import Login from "./components/Login";
+import Register from "./components/Register";
 
 export default function App() {
   return (
     <>
       <Main>
-        <Login />
+        <Register />
       </Main>
     </>
   );
