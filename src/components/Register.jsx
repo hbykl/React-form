@@ -102,7 +102,10 @@ export default function Register() {
               Submit
             </button>
 
-            <button className="bg-gray-800 rounded-xl p-1 px-5 text-white hover:bg-black/70 transition">
+            <button
+              type="reset"
+              className="bg-gray-800 rounded-xl p-1 px-5 text-white hover:bg-black/70 transition"
+            >
               Reset
             </button>
           </div>
